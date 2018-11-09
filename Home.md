@@ -29,7 +29,7 @@ Welcome to the BlockChainBasicY wiki!
 - Input Array, contains **references **to previous transactions that prove the sender has funds to send.
 - Outputs, which shows the amount relevant addresses received in the transaction. ( These outputs are referenced as inputs in new transactions ) ?
 
-### Signature
+## Signature
 ### What things Signature holds?
 - Private key
 - data (encodedStrOfSenderPublicKey+encodedStrOfReceipientPublicKey+value)
