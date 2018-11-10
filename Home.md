@@ -2,7 +2,7 @@ Welcome to the BlockChainBasicY wiki!
 
 ## Preparing a Wallet
 ### Things need to know
-- In crypto-currencies, coin ownership is transferred on the Blockchain as **transactions**, participants have an **address **which funds can be sent to and from.
+- In crypto-currencies, coin ownership is transferred on the Blockchain as **transactions**, participants have an **address** which funds can be sent to and from.
 - Basically Wallets can just store the **participants address**. [however, some are also software able to make new transactions on the Blockchain.]
 ### What things Wallet holds? 
 1. Public key
